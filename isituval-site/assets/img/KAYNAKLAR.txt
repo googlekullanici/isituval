@@ -1,0 +1,12 @@
+Görseller Unsplash'tan alınmıştır (Unsplash License — ücretsiz, ticari kullanım serbest, atıf zorunlu değil).
+hero-daire.jpg       https://unsplash.com/photos/brown-couch-with-two-white-throw-pillows-lLDh9JppH2c
+hero-oda.jpg         https://unsplash.com/photos/green-sofa-near-glass-window-g_P3PajXIog
+ic-1.jpg             https://unsplash.com/photos/a-living-room-filled-with-furniture-and-a-painting-on-the-wall-uq2PnFGEU_o
+ic-2.jpg             https://unsplash.com/photos/a-living-room-filled-with-furniture-and-pictures-on-the-wall-rk_t-yyJak0
+tablo-gunbatimi.jpg  https://unsplash.com/photos/river-in-yosemite-valley-at-low-light-NRQV-hBF10M
+tablo-gece-deniz.jpg https://unsplash.com/photos/boat-on-blue-lake-beneath-mountains-RRn7VvZCbas
+tablo-orman.jpg      https://unsplash.com/photos/a-painting-of-a-mountain-scene-with-a-lake-6PVvj48pPOc
+tablo-geometrik.jpg  https://unsplash.com/photos/a-painting-of-a-country-road-and-a-house-F7PTXUuNR0s
+tablo-renk-alanlari.jpg https://unsplash.com/photos/lake-between-steep-green-mountains-gUDNK8NqYHk
+tablo-suluboya.jpg   https://unsplash.com/photos/child-and-woman-at-the-gate-near-cabin-and-trees-painting-4lDX-xTLl3Q
+banyo.jpg            https://unsplash.com/photos/white-ceramic-bathtub-beside-white-wall-8c5NfqhcdSw
